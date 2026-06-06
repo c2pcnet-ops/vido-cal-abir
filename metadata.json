@@ -1,0 +1,6 @@
+{
+  "name": "Zoom Clone",
+  "description": "A fully functional, real-time video conferencing application featuring mesh WebRTC, custom waiting rooms, side chat, and admin panel.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
